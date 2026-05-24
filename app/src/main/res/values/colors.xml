@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="primary">#FF7A59</color>
+    <color name="primary_dark">#E85D3F</color>
+
+    <color name="secondary">#2A9D8F</color>
+    <color name="accent_yellow">#FFD166</color>
+
+    <color name="background">#FFF6EC</color>
+    <color name="card">#FFFFFF</color>
+
+    <color name="text_primary">#2B2B2B</color>
+    <color name="text_secondary">#7C6F66</color>
+
+    <color name="soft_coral">#FFE1D6</color>
+    <color name="soft_teal">#DDF5F1</color>
+    <color name="white">#FFFFFF</color>
+
+</resources>
