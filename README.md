@@ -43,14 +43,3 @@ Kelas : B
 ## API
 
 https://www.themealdb.com/
-
-## Cara Menjalankan
-
-1. Clone repository
-2. Buka menggunakan Android Studio
-3. Sync Gradle
-4. Jalankan aplikasi
-
-## Materi Praktikum
-
-Project ini dibuat untuk memenuhi tugas praktikum Android Programming mengenai Volley Networking dan SwipeRefreshLayout.
